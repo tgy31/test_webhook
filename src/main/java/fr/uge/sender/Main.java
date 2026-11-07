@@ -7,6 +7,7 @@ public class Main {
 		val++;
 		int s;
 		IO.println(s);
+		IO.println("test");
 		
 	}
 }
