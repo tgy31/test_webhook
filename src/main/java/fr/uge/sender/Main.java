@@ -7,5 +7,6 @@ public class Main {
 		val++;
 		int s;
 		IO.println(s + 9);
+		var unused = 49;
 	}
 }
