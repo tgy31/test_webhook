@@ -6,6 +6,6 @@ public class Main {
 		var val= 5;
 		val++;
 		int s;
-		IO.println(s + 8);
+		IO.println(s + 9);
 	}
 }
