@@ -19,7 +19,7 @@ public class Main {
         System.out.println(args);
         int val = 5;
         val++;
-        var unused = 45;
+        var unused = 44;
 
         System.out.println(main.average(new int[] {1, 2}));
         System.out.println(main.isAdmin(args.length > 0 ? args[0] : "guest"));
