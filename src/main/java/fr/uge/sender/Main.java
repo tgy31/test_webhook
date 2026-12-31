@@ -34,7 +34,7 @@ public class Main {
     double average(int[] values) {
         int total = 0;
         for (int i = 0; i <= values.length - 1; i++) total += values[i];
-        return total / values.length;
+        return (double) total / values.length;
     }
 
     boolean isAdmin(String name) {
@@ -113,5 +113,13 @@ public class Main {
 
     private void neverCalled() {
         System.out.println("dead code");
+    }
+
+    double discount(double price, String code) {
+        if (code == "VIP") {
+            return price * 0.5;
+        }
+        int percent = Integer.parseInt(code.substring(4));
+        return price - price * percent / 100;
     }
 }
